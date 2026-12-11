@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08745b">
+<meta name="description" content="نور؛ همراه آرام و دقیق شما برای تلاوت، تدبر و مطالعه قرآن کریم">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>نور | قرآن کریم</title>
+<style>
+:root{--green:#08745b;--green2:#0c9272;--ink:#18342d;--muted:#73847e;--paper:#fbfdfb;--card:#fff;--line:#e6eee9;--soft:#eef7f2;--gold:#c6a96b;--shadow:0 12px 36px #143c2a0d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.8}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}a{color:inherit}
+.app{max-width:1120px;margin:auto;padding:0 18px 100px}.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0 16px}.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border-radius:16px;background:linear-gradient(145deg,#0c9272,#075844);display:grid;place-items:center;color:#fff;font-size:25px;box-shadow:0 8px 20px #08745b30}.brand strong{font-size:20px;letter-spacing:.2px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:-5px}.top-actions{display:flex;gap:8px}.iconbtn,.ghost{background:#fff;border:1px solid var(--line);border-radius:13px;padding:9px 12px;color:var(--ink)}.hero{background:linear-gradient(120deg,#075844,#0c9272);border-radius:26px;padding:25px;color:white;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"۞";position:absolute;left:22px;top:-35px;font-size:180px;color:#ffffff12}.eyebrow{font-size:12px;opacity:.8}.hero h1{font-size:25px;margin:8px 0}.hero p{margin:0;opacity:.86;font-size:13px}.continue{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:#ffffffeb;color:#075844;border-radius:13px;padding:10px 15px;font-weight:bold;font-size:13px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.quick button{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 8px;text-align:center;color:var(--ink);box-shadow:var(--shadow)}.quick b{display:block;font-size:22px;color:var(--green)}.quick span{font-size:12px;color:var(--muted)}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:25px 0 12px}.sectionhead h2{font-size:17px;margin:0}.muted{color:var(--muted);font-size:12px}.daily,.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}.daily .arabic{font-family:"Noto Naskh Arabic",Tahoma,serif;font-size:24px;line-height:2.1;text-align:center;color:#244d40}.daily .translation{text-align:center;color:#65766f;font-size:13px;margin:8px 0 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel h3{font-size:14px;margin:0 0 10px}.listrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.listrow:last-child{border:0}.pill{background:var(--soft);color:var(--green);padding:4px 9px;border-radius:20px;font-size:11px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:8px max(12px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom))}.nav{width:min(720px,100%);display:flex;justify-content:space-around}.nav button{background:none;color:#7d8d86;font-size:11px;display:grid;gap:2px;justify-items:center;padding:4px 10px}.nav button span{font-size:20px}.nav button.active{color:var(--green);font-weight:bold}
+.view{display:none}.view.active{display:block}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.field{width:100%;border:1px solid var(--line);background:#fff;border-radius:13px;padding:12px;color:var(--ink);outline-color:var(--green)}.toolbar .field{flex:1;min-width:160px}.surah{display:flex;justify-content:space-between;align-items:center;padding:15px;background:#fff;border:1px solid var(--line);border-radius:15px;margin:8px 0;text-align:right;width:100%;color:var(--ink)}.surah small{color:var(--muted)}.verse{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0}.verse .arabic{font-size:25px;line-height:2.1;text-align:center;font-family:"Noto Naskh Arabic",Tahoma,serif}.verse .trans{font-size:13px;color:#61736b;margin-top:10px}.verse-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.mini{font-size:11px;border:1px solid var(--line);background:#fbfdfb;border-radius:10px;padding:7px 10px;color:var(--green)}.readerhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.readerhead h2{font-size:18px}.empty{text-align:center;padding:32px 16px;color:var(--muted);background:#fff;border:1px dashed #d8e6de;border-radius:18px}.progress{height:8px;background:#eaf1ed;border-radius:9px;overflow:hidden}.progress i{display:block;height:100%;background:var(--green);width:0}
+.modal{position:fixed;inset:0;background:#10251e66;display:none;align-items:end;justify-content:center;z-index:10}.modal.open{display:flex}.sheet{background:var(--paper);width:min(680px,100%);border-radius:24px 24px 0 0;padding:22px;max-height:85vh;overflow:auto}.sheet textarea{min-height:110px;resize:vertical}.primary{background:var(--green);color:white;border-radius:12px;padding:11px 16px}.secondary{background:var(--soft);color:var(--green);border-radius:12px;padding:10px 14px}.tiny{font-size:11px;color:var(--muted)}.ltr{direction:ltr;text-align:left}
+@media(max-width:650px){.app{padding:0 14px 100px}.quick{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.hero{padding:21px}.hero h1{font-size:22px}.top{padding-top:16px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="mark">ن</div><div><strong>Noor <span style="color:var(--green)">| نور</span></strong><small>همراه تلاوت و تدبر</small></div></div>
+ <div class="top-actions"><button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته">◐</button><button class="iconbtn" id="installBtn" hidden>نصب اپ</button></div>
+</header>
+
+<main>
+<section class="view active" id="homeView">
+ <div class="hero"><div class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h1>با قرآن، آرام‌تر زندگی کن.</h1><p>لحظه‌ای برای تلاوت، اندیشه و نزدیک‌تر شدن.</p><button class="continue" onclick="showView('quranView')">شروع تلاوت <span>←</span></button></div>
+ <div class="quick">
+  <button onclick="showView('quranView')"><b>۞</b><span>قرآن کریم</span></button>
+  <button onclick="showView('searchView')"><b>⌕</b><span>جست‌وجو</span></button>
+  <button onclick="showView('savedView')"><b>♡</b><span>نشان‌شده‌ها</span></button>
+  <button onclick="showView('libraryView')"><b>☼</b><span>مطالعه من</span></button>
+ </div>
+ <div class="sectionhead"><h2>تدبر امروز</h2><span class="muted" id="todayDate"></span></div>
+ <div class="daily"><div class="arabic">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۞ إِنَّ مَعَ الْعُسْرِ يُسْرًا</div><p class="translation">پس بی‌تردید با دشواری، آسانی است؛ آری، با دشواری آسانی است.</p><div class="tiny" style="text-align:center;margin-top:8px">سوره شرح، آیات ۵ و ۶ · نمونه نمایشی</div></div>
+ <div class="sectionhead"><h2>ادامه مطالعه</h2><span class="muted">پیشرفت محلی</span></div>
+ <div class="panel"><div class="listrow"><span>آیات خوانده‌شده</span><b id="readCount">۰</b></div><div class="progress"><i id="progressBar"></i></div><p class="tiny">پیشرفت مطالعه روی همین دستگاه ذخیره می‌شود.</p></div>
+ <div class="sectionhead"><h2>دسترسی سریع</h2></div>
+ <div class="grid2"><div class="panel"><h3>احادیث اهل‌بیت علیهم‌السلام</h3><p class="muted">بخش آماده برای افزودن احادیث مستند همراه مأخذ.</p></div><div class="panel"><h3>مناسبت‌ها و اوقات شرعی</h3><p class="muted">برای محاسبه دقیق اوقات شرعی، شهر و روش محاسبه باید تنظیم شود.</p></div></div>
+</section>
+
+<section class="view" id="quranView">
+ <div class="readerhead"><h2>قرآن کریم</h2><span class="pill">حالت مصحف / آیه‌محور</span></div>
+ <div class="toolbar"><input class="field" id="surahFilter" placeholder="جست‌وجوی نام سوره..."><button class="secondary" id="readingMode">حالت آیه‌محور</button></div>
+ <div id="surahList"></div>
+ <div id="reader" hidden><div class="readerhead"><button class="ghost" id="backSurahs">→ فهرست سوره‌ها</button><h2 id="surahTitle"></h2></div><div id="verses"></div></div>
+</section>
+
+<section class="view" id="searchView">
+ <h2>جست‌وجوی قرآن</h2><p class="muted">در متن و ترجمه‌های واردشده جست‌وجو کنید.</p>
+ <input class="field" id="searchInput" placeholder="عبارت موردنظر را بنویسید..."><div id="searchResults"></div>
+</section>
+
+<section class="view" id="savedView">
+ <h2>نشان‌شده‌ها و یادداشت‌ها</h2><div id="savedList"></div>
+</section>
+
+<section class="view" id="libraryView">
+ <h2>کتابخانه و تنظیمات</h2>
+ <div class="panel">
+  <div class="listrow"><span>ترجمه فارسی</span><select id="translationSelect" class="field" style="width:auto"><option>فولادوند</option><option>مکارم شیرازی</option><option>الهی قمشه‌ای</option></select></div>
+  <div class="listrow"><span>ترجمه انگلیسی</span><span class="pill">قابل افزودن</span></div>
+  <div class="listrow"><span>صوت و قاریان</span><span class="pill">مدیریت دانلود در نسخه بعد</span></div>
+  <div class="listrow"><span>پشتیبان‌گیری یادداشت‌ها</span><button class="mini" id="exportBtn">خروجی JSON</button></div>
+  <div class="listrow"><span>واردکردن داده معتبر قرآن</span><label class="mini" for="dataImport">انتخاب فایل JSON</label><input id="dataImport" type="file" accept="application/json" hidden></div>
+ </div>
+ <p class="tiny">نور در این نسخه بدون حساب کاربری هم کار می‌کند. داده‌ها روی همین دستگاه نگهداری می‌شوند. همگام‌سازی حساب کاربری هنوز پیاده‌سازی نشده است.</p>
+ <div class="panel"><h3>درباره دقت منابع</h3><p class="muted">برای جلوگیری از نسبت‌دادن متن یا ترجمه نادقیق به قرآن، این نسخه فقط یک داده نمونه نمایشی دارد. متن کامل عثمان‌طه، ترجمه‌ها، تفسیر، شأن نزول و احادیث باید از مجموعه‌داده‌های معتبر و دارای مجوز وارد شوند و پیش از انتشار مقابله شوند.</p></div>
+</section>
+</main>
+</div>
+
+<nav class="bottom"><div class="nav">
+<button class="active" data-view="homeView"><span>⌂</span>خانه</button>
+<button data-view="quranView"><span>۞</span>قرآن</button>
+<button data-view="searchView"><span>⌕</span>جست‌وجو</button>
+<button data-view="savedView"><span>♡</span>نشان‌ها</button>
+<button data-view="libraryView"><span>▤</span>بیشتر</button>
+</div></nav>
+
+<div class="modal" id="noteModal"><div class="sheet"><div class="sectionhead"><h2 id="modalTitle">یادداشت آیه</h2><button class="ghost" id="closeModal">بستن</button></div><textarea class="field" id="noteText" placeholder="برداشت یا یادداشت خود را بنویسید..."></textarea><div style="display:flex;gap:8px;margin-top:12px"><button class="primary" id="saveNote">ذخیره یادداشت</button><button class="secondary" id="toggleBookmark">♡ نشان‌گذاری</button></div></div></div>
+<script src="app.js"></script>
+</body></html>
